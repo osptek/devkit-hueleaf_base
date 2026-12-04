@@ -254,8 +254,7 @@ The Playlist box at the top of the gallery decides **which images loop and in wh
 1. A TF card is inserted and contains images.
 2. The Playlist box has at least one image (with an empty box the key does nothing).
 3. The device has connected to WiFi since boot.
-4. After a power cycle, a phone must have connected at least once to give the device the display waveform; the device remembers it, so later restarts no longer need the phone.
-5. While a phone is sending or the device is refreshing, presses are ignored; repeated presses during a refresh are dropped, so it will not skip several images in a row.
+4. While a phone is sending or the device is refreshing, presses are ignored; repeated presses during a refresh are dropped, so it will not skip several images in a row.
 
 > 💡 If the key does nothing, connect a serial console and look for log lines starting with `key_next`: at startup it prints `power key = next image`, and on each press it prints the result or the reason.
 
@@ -317,21 +316,14 @@ The Playlist box at the top of the gallery decides **which images loop and in wh
 </details>
 
 <details>
-<summary><b>Q6　"设备没有收到驱动波形，请重试" (The device did not receive the drive waveform)</b></summary>
-
-- Just retry. The mini program sends the waveform at the start of every connection.
-
-</details>
-
-<details>
-<summary><b>Q7　"设备正在忙，请稍后再试" (The device is busy)</b></summary>
+<summary><b>Q6　"设备正在忙，请稍后再试" (The device is busy)</b></summary>
 
 - The device may still be refreshing or handling the previous upload. Wait a moment and try again.
 
 </details>
 
 <details>
-<summary><b>Q8　Gallery says "设备没有检测到 SD 卡" (No SD card detected)</b></summary>
+<summary><b>Q7　Gallery says "设备没有检测到 SD 卡" (No SD card detected)</b></summary>
 
 - Make sure the TF card is inserted properly and is FAT32.
 - Re-insert the card, then pull down to refresh the gallery.
@@ -339,21 +331,21 @@ The Playlist box at the top of the gallery decides **which images loop and in wh
 </details>
 
 <details>
-<summary><b>Q9　Saving fails: "SD 卡空间不足或图片已满" (SD card full)</b></summary>
+<summary><b>Q8　Saving fails: "SD 卡空间不足或图片已满" (SD card full)</b></summary>
 
 - Delete some images you no longer need, or use a larger card (up to 200 images).
 
 </details>
 
 <details>
-<summary><b>Q10　Saving fails: "设备里没有可保存的图片，请先发送一张" (Nothing to save — send an image first)</b></summary>
+<summary><b>Q9　Saving fails: "设备里没有可保存的图片，请先发送一张" (Nothing to save — send an image first)</b></summary>
 
 - What is saved is the image currently on the screen. If you just sent a new image that did not finish, or the device was restarted, there is nothing to save. Send it again, then tap save.
 
 </details>
 
 <details>
-<summary><b>Q11　Thumbnails stay on "加载中" (Loading)</b></summary>
+<summary><b>Q10　Thumbnails stay on "加载中" (Loading)</b></summary>
 
 - Thumbnails are fetched one by one in the background; with many images it takes a while.
 - If they still don't appear after a long time, pull down to refresh the gallery.
@@ -361,7 +353,7 @@ The Playlist box at the top of the gallery decides **which images loop and in wh
 </details>
 
 <details>
-<summary><b>Q12　I can't drag in the Playlist box</b></summary>
+<summary><b>Q11　I can't drag in the Playlist box</b></summary>
 
 - You need to **long-press** briefly before dragging starts; move your finger once the thumbnail follows it.
 - You can also tap an image and use "Add to Playlist box" from the menu instead.
@@ -369,7 +361,7 @@ The Playlist box at the top of the gallery decides **which images loop and in wh
 </details>
 
 <details>
-<summary><b>Q13　The power key does nothing</b></summary>
+<summary><b>Q12　The power key does nothing</b></summary>
 
 - Check whether the Playlist box is empty, whether the card has images, and whether the device is online.
 - Presses are ignored during a screen refresh.
@@ -378,7 +370,7 @@ The Playlist box at the top of the gallery decides **which images loop and in wh
 </details>
 
 <details>
-<summary><b>Q14　Ghosting or color differences on the screen</b></summary>
+<summary><b>Q13　Ghosting or color differences on the screen</b></summary>
 
 - This is a characteristic of e-ink; refreshing a few more times helps. The preview colors also differ slightly from the real screen.
 
@@ -394,7 +386,6 @@ The Playlist box at the top of the gallery decides **which images loop and in wh
 - The e-ink image stays after power-off; it is still a good idea to change the image now and then to protect the screen.
 - Avoid high temperature, humidity and long exposure to strong sunlight.
 - The device serves only one phone at a time; take turns when several people use it.
-- The drive waveform data used by the mini program is restricted material. Do not share the mini program source or that data.
 
 ---
 
