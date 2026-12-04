@@ -190,7 +190,7 @@ Works with the WeChat mini program "鱼鹰开源": the phone connects to the dev
 The firmware is a merged image and is flashed at `0x0`:
 
 ```bash
-esptool.py --chip esp32c5 write_flash 0x0 examples/hueleaf_base_demo/firmware/hueleaf_base_demo_0x0.bin
+esptool.py --chip esp32c5 write_flash 0x0 examples/hueleaf_base_demo/firmware/hueleaf_base-wechat_miniprogram-demo_0x0.bin
 ```
 
 **Build from source**
