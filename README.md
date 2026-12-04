@@ -1,36 +1,20 @@
 # 彩叶（基础版） HueLeaf Base
 
-OSPTEK 墨水屏开发套件 · ESP32-C5 主控 · 3.7″ 六色墨水屏 · 双频 Wi-Fi 6
+ESP32-C5 墨水屏开发套件，3.7 英寸六色墨水屏，双频 Wi-Fi 6。
 
-<p align="center">
-  <img src="docs/images/banner.png" alt="OSPTEK 彩叶 HueLeaf 墨水屏开发套件 基础版" width="100%">
-  <img src="docs/images/overview.jpg" >
-  <img src="docs/images/button.jpg" >
-</p>
+<p align="center"><img src="docs/images/banner.png" alt="OSPTEK 彩叶 HueLeaf 墨水屏开发套件 基础版" width="100%"></p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MCU-ESP32--C5-1E1E1E?style=for-the-badge" alt="MCU">
-  <img src="https://img.shields.io/badge/PMU-AXP2101-D93A2B?style=for-the-badge" alt="PMU">
-  <img src="https://img.shields.io/badge/E--Paper-3.7%22%206--Color-F0BE32?style=for-the-badge" alt="Display">
-  <img src="https://img.shields.io/badge/Wi--Fi%206-2.4%20%2F%205%20GHz-2058C4?style=for-the-badge" alt="Wi-Fi">
-  <img src="https://img.shields.io/badge/RTC-PCF8563-2E8B4A?style=for-the-badge" alt="RTC">
-</p>
-
-<p align="center">
-  <b>简体中文</b> &nbsp;|&nbsp; <a href="README_EN.md">English</a>
-</p>
-
-<img src="docs/images/divider.svg" alt="" width="100%" height="6">
+简体中文 | [English](README_EN.md)
 
 ## 简介
 
-彩叶 HueLeaf 是 OSPTEK 推出的墨水屏开发套件，本仓库对应其基础版。
+彩叶 HueLeaf 是 OSPTEK 的墨水屏开发套件，本仓库对应基础版。
 
-基础版以 ESP32-C5 为主控，搭载一块 3.7 英寸六色墨水屏，可显示黑、白、红、黄、蓝、绿六种颜色。板上集成 AXP2101 电源管理芯片、PCF8563 RTC 时钟、MSA321 加速度计、4 MB Flash 和 TF 卡槽，ESP32-C5 提供 2.4 GHz / 5 GHz 双频 Wi-Fi 6 连接。基础版内置 500maH 3.7V标压锂电池，带NTC检测，深度睡眠预计可待机30天以上
+基础版以 ESP32-C5 为主控，搭载一块 3.7 英寸六色墨水屏，可显示黑、白、红、黄、蓝、绿六种颜色。板上集成 AXP2101 电源管理芯片、PCF8563 RTC 时钟、MSA321 加速度计、4 MB Flash 和 TF 卡槽，ESP32-C5 提供 2.4 GHz / 5 GHz 双频 Wi-Fi 6 连接。
 
-整机采用挂牌式外壳，可以挂在胸前当电子工牌，也可以放在桌面上使用。墨水屏只在刷新画面时耗电，配合 AXP2101 的锂电池管理和 PCF8563 的定时唤醒，设备可以长时间休眠、按需刷新，适合用电池长期供电。
+整机内置 500 mAh、3.7 V 标称电压的锂电池，带 NTC 检测，深度睡眠预计可待机 30 天以上。外壳为挂牌式，可以挂在胸前当电子工牌，也可以放在桌面上使用。墨水屏只在刷新画面时耗电，配合 AXP2101 的锂电池管理和 PCF8563 的定时唤醒，设备可以长时间休眠、按需刷新。
 
-目前发布的外壳为3D打印版本，厚度约8.5mm。您可以在这个链接内找到我们公开发布的外壳：https://makerworld.com.cn/zh/models/3128516-yu-ying-guang-dian-esp32c5xin-pian-3-7ying-cun-mo#profileId-3685850
+目前发布的外壳为 3D 打印版本，厚度约 8.5 mm，模型见 [MakerWorld](https://makerworld.com.cn/zh/models/3128516-yu-ying-guang-dian-esp32c5xin-pian-3-7ying-cun-mo#profileId-3685850)。
 
 本仓库面向二次开发，提供基于 ESP-IDF 的示例代码、出厂固件和硬件资料。
 
@@ -57,6 +41,14 @@ OSPTEK 墨水屏开发套件 · ESP32-C5 主控 · 3.7″ 六色墨水屏 · 双
 | 指示灯 | 充电指示（蓝）、开机指示（绿） |
 
 完整原理图见 [hardware/HueLeaf_Base_Schematic_V1.0.pdf](hardware/HueLeaf_Base_Schematic_V1.0.pdf)，元件位置见位号图 [hardware/HueLeaf_Base_Placement.pdf](hardware/HueLeaf_Base_Placement.pdf)。
+
+### 接口与指示灯
+
+<p align="center"><img src="docs/images/interface.png" alt="接口与指示灯" width="100%"></p>
+
+### 按键说明
+
+<p align="center"><img src="docs/images/buttons.png" alt="POWER 与 BOOT 按键说明" width="100%"></p>
 
 ### 引脚分配
 
@@ -209,9 +201,3 @@ idf.py build flash monitor
 - 代码（`examples/`）：[Apache-2.0](LICENSE)
 - 硬件资料与文档（`hardware/`、`docs/`）：[CC BY-NC-SA 4.0](LICENSE-CC-BY-NC-SA-4.0)
 - 第三方组件（如 Vue）沿用其原有许可证
-
-<img src="docs/images/divider.svg" alt="" width="100%" height="6">
-
-<p align="center">
-  <b>O S P T E K</b> &nbsp;·&nbsp; <code>HUELEAF-BASE</code>
-</p>
