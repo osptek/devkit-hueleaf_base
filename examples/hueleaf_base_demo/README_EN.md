@@ -22,6 +22,9 @@ Firmware (ESP32-C5) + WeChat Mini Program "**鱼鹰开源**" (Osprey Open Source
 | [④ Mini Program Guide](#-mini-program-guide) | [⑤ Buttons on the Device](#-buttons-on-the-device) | [⑥ Choosing a Color Format](#-choosing-a-color-format) |
 | [⑦ Troubleshooting](#-troubleshooting) | [⑧ Usage Notes](#-usage-notes) | [⑨ Specs & Limits](#-specs--limits) |
 
+> [!TIP]
+> 🎬 **Tutorial video**: [video/hueleaf_base_demo_tutorial.mp4](video/hueleaf_base_demo_tutorial.mp4) (about 3 min, silent, portrait)
+
 > [!NOTE]
 > This manual describes the current software and firmware as built. Items marked with ⚠ need special attention.
 
@@ -262,9 +265,9 @@ The Playlist box at the top of the gallery decides **which images loop and in wh
 
 | Format | Characteristics | Best for |
 | --- | --- | --- |
-| **6-Color** (6色) | The 6 native e-ink colors; best compatibility and **fastest refresh** | Illustrations, posters, when speed matters |
-| **True Color** (真彩) | Refreshes twice; richer color than 6-Color, smaller data than Full Color, faster than Full Color | Everyday photos — a balance of speed and quality |
-| **Full Color** (全彩) | **Best** color fidelity, largest data (about 507 KB), slowest refresh | Landscapes and portraits where color matters most |
+| **6-Color** (6色) | The 6 native e-ink colors; best compatibility | Illustrations, posters |
+| **True Color** (真彩) | Refreshes twice; richer color than 6-Color, smaller data than Full Color | Everyday photos — a balance of data size and quality |
+| **Full Color** (全彩) | **Best** color fidelity, largest data (about 507 KB) | Landscapes and portraits where color matters most |
 
 > 💡 Try 6-Color or True Color first; switch to Full Color if you want the best result.
 
