@@ -183,21 +183,14 @@ The default orientation is set by `EINK_ROTATION` in `examples/3.7einkDvb/main/p
 
 ### hueleaf_base_demo Mini Program Image Upload
 
-Works with the WeChat mini program "鱼鹰开源": the phone connects to the device over Bluetooth and sets up Wi-Fi, then sends pictures to the e-paper display over the local network. Pictures can be saved to the TF card, recalled from the device gallery and played in a loop. Source: [`examples/hueleaf_base_demo/src`](examples/hueleaf_base_demo/src); firmware: [`firmware/`](examples/hueleaf_base_demo/firmware). See the [`README_EN.md`](examples/hueleaf_base_demo/README_EN.md) in that folder for usage.
+Works with the WeChat mini program "鱼鹰开源": the phone connects to the device over Bluetooth and sets up Wi-Fi, then sends pictures to the e-paper display over the local network. Pictures can be saved to the TF card, recalled from the device gallery and played in a loop. A prebuilt firmware is provided for now: [`firmware/`](examples/hueleaf_base_demo/firmware). See the [`README_EN.md`](examples/hueleaf_base_demo/README_EN.md) in that folder for usage.
 
-**Flash the prebuilt firmware**
+**Flash the firmware**
 
 The firmware is a merged image and is flashed at `0x0`:
 
 ```bash
 esptool.py --chip esp32c5 write_flash 0x0 examples/hueleaf_base_demo/firmware/hueleaf_base-wechat_miniprogram-demo_0x0.bin
-```
-
-**Build from source**
-
-```bash
-cd examples/hueleaf_base_demo/src
-idf.py build flash monitor
 ```
 
 ## License

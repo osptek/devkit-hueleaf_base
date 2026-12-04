@@ -179,21 +179,14 @@ Wi-Fi 信息会保存在设备中，下次开机自动连接；12 秒内未连�
 
 ### hueleaf_base_demo 小程序传图
 
-配合微信小程序「鱼鹰开源」使用：手机通过蓝牙连接设备并配网，再经局域网把图片发送到墨水屏，可存入 TF 卡、从设备图库调出和循环播放。代码位于 [`examples/hueleaf_base_demo/src`](examples/hueleaf_base_demo/src)，固件位于 [`firmware/`](examples/hueleaf_base_demo/firmware)，使用说明见该目录下的 [`README.md`](examples/hueleaf_base_demo/README.md)。
+配合微信小程序「鱼鹰开源」使用：手机通过蓝牙连接设备并配网，再经局域网把图片发送到墨水屏，可存入 TF 卡、从设备图库调出和循环播放。目前提供预编译固件，固件位于 [`firmware/`](examples/hueleaf_base_demo/firmware)，使用说明见该目录下的 [`README.md`](examples/hueleaf_base_demo/README.md)。
 
-**直接烧录**
+**烧录固件**
 
 固件为合并镜像，从 `0x0` 地址烧录：
 
 ```bash
 esptool.py --chip esp32c5 write_flash 0x0 examples/hueleaf_base_demo/firmware/hueleaf_base-wechat_miniprogram-demo_0x0.bin
-```
-
-**从源码编译烧录**
-
-```bash
-cd examples/hueleaf_base_demo/src
-idf.py build flash monitor
 ```
 
 ## 许可证
