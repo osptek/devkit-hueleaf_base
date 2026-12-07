@@ -17,6 +17,7 @@ ESP32-C5 墨水屏开发套件，3.7 英寸六色墨水屏，双频 Wi-Fi 6。
 目前发布的外壳为 3D 打印版本，厚度约 8.5 mm，模型见 [MakerWorld](https://makerworld.com.cn/zh/models/3128516-yu-ying-guang-dian-esp32c5xin-pian-3-7ying-cun-mo#profileId-3685850)。
 
 本仓库面向二次开发，提供基于 ESP-IDF 的示例代码、出厂固件和硬件资料。
+20261204更新：新增了微信小程序传图固件，烧录固件后可以打开微信小程序“鱼鹰开源”体验最新功能！
 
 ### 典型用途
 
