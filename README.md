@@ -48,6 +48,10 @@ ESP32-C5 墨水屏开发套件，3.7 英寸六色墨水屏，双频 Wi-Fi 6。
 
 <p align="center"><img src="docs/images/interface.png" alt="接口与指示灯" width="100%"></p>
 
+### 外形尺寸
+
+<p align="center"><img src="docs/images/image.png" alt="外形尺寸" width="100%"></p>
+
 ### 按键说明
 
 <p align="center"><img src="docs/images/buttons.png" alt="POWER 与 BOOT 按键说明" width="100%"></p>
