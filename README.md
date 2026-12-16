@@ -192,7 +192,7 @@ Wi-Fi 信息会保存在设备中，下次开机自动连接；12 秒内未连�
 固件为合并镜像，从 `0x0` 地址烧录：
 
 ```bash
-esptool.py --chip esp32c5 write_flash 0x0 examples/hueleaf_base_demo/firmware/hueleaf_base-wechat_miniprogram-demo_0x0-v1.0.0.bin
+esptool.py --chip esp32c5 write_flash 0x0 examples/hueleaf_base_demo/firmware/hueleaf_base-wechat_miniprogram-demo_0x0-v1.0.1.bin
 ```
 
 ## 许可证
